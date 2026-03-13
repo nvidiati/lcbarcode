@@ -1,0 +1,5 @@
+[31-Oct-2022 06:13:13 UTC] PHP Warning:  "continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"? in /home1/mediaex1/public_html/cris05/projects/lcbarcode/vendor/tecnickcom/tcpdf/tcpdf.php on line 17778
+[31-Oct-2022 06:13:13 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home1/mediaex1/public_html/cris05/projects/lcbarcode/vendor/spipu/html2pdf/_class/locale.class.php on line 68
+[31-Oct-2022 06:13:13 UTC] PHP Warning:  chr() expects parameter 1 to be int, string given in /home1/mediaex1/public_html/cris05/projects/lcbarcode/vendor/tecnickcom/tcpdf/include/tcpdf_fonts.php on line 1668
+[31-Oct-2022 06:13:13 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home1/mediaex1/public_html/cris05/projects/lcbarcode/vendor/spipu/html2pdf/_class/locale.class.php on line 68
+[31-Oct-2022 06:13:13 UTC] PHP Warning:  chr() expects parameter 1 to be int, string given in /home1/mediaex1/public_html/cris05/projects/lcbarcode/vendor/tecnickcom/tcpdf/include/tcpdf_fonts.php on line 1668
