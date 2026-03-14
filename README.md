@@ -19,7 +19,7 @@ Los datos necesarios para generar cada etiqueta son enviados mediante
 **parámetros GET**, lo que permite integrarlo fácilmente con otros
 sistemas o scripts.
 
-------------------------------------------------------------------------
+---
 
 # 📸 Vista previa
 
@@ -31,34 +31,34 @@ sistemas o scripts.
 
 ![Segundo estilo](docs/bc2.jpg)
 
-------------------------------------------------------------------------
+---
 
 # ✨ Características
 
--   🏷 Generación automática de **labels imprimibles**
--   📦 Incluye **códigos de barras**
--   💲 Muestra **precio del producto**
--   🧾 Generación de etiquetas en **PDF**
--   ⚡ Generación dinámica mediante **parámetros GET**
--   🖨 Optimizado para **impresión directa**
--   🛍 Ideal para **tiendas de ropa o retail**
+- 🏷 Generación automática de **labels imprimibles**
+- 📦 Incluye **códigos de barras**
+- 💲 Muestra **precio del producto**
+- 🧾 Generación de etiquetas en **PDF**
+- ⚡ Generación dinámica mediante **parámetros GET**
+- 🖨 Optimizado para **impresión directa**
+- 🛍 Ideal para **tiendas de ropa o retail**
 
-------------------------------------------------------------------------
+---
 
 # 🛠 Tecnologías utilizadas
 
 Este proyecto fue desarrollado utilizando:
 
--   **PHP**
--   **HTML**
--   **CSS**
--   **html2pdf (PHP library)**
--   **Barcode generation**
+- **PHP**
+- **HTML**
+- **CSS**
+- **html2pdf (PHP library)**
+- **Barcode generation**
 
 La librería **html2pdf** permite convertir HTML en documentos PDF listos
 para imprimir.
 
-------------------------------------------------------------------------
+---
 
 # ⚙️ Cómo funciona
 
@@ -68,7 +68,7 @@ para imprimir.
 3.  La librería **html2pdf** convierte el HTML en un **archivo PDF**.
 4.  El resultado es una **etiqueta lista para imprimir**.
 
-------------------------------------------------------------------------
+---
 
 # 📥 Ejemplo de uso
 
@@ -78,18 +78,18 @@ Un ejemplo de llamada al script podría ser:
 
 Esto generará automáticamente la etiqueta con:
 
--   Nombre del producto
--   Talla
--   Precio
--   Código de barras
+- Nombre del producto
+- Talla
+- Precio
+- Código de barras
 
-------------------------------------------------------------------------
+---
 
 # 🚀 Instalación
 
 Clonar el repositorio:
 
-``` bash
+```bash
 git clone https://github.com/nvidiati/lcbarcode.git
 ```
 
@@ -104,7 +104,7 @@ Abrir en el navegador:
 Asegúrate de tener instaladas las dependencias necesarias para
 **html2pdf**.
 
-------------------------------------------------------------------------
+---
 
 # 📁 Estructura del proyecto
 
@@ -119,31 +119,7 @@ Asegúrate de tener instaladas las dependencias necesarias para
     │   └── bc2.jpg
     └── README.md
 
-------------------------------------------------------------------------
-
-# 💡 Posibles mejoras
-
-Algunas mejoras que podrían implementarse:
-
--   Editor visual para diseñar etiquetas
--   Soporte para múltiples tamaños de label
--   Generación masiva de etiquetas
--   Exportación por lotes
--   Integración con sistemas de inventario
-
-------------------------------------------------------------------------
-
-# 📚 Casos de uso
-
-Este sistema puede utilizarse en:
-
--   **Tiendas de ropa**
--   **Retail**
--   **Inventarios**
--   **Etiquetado de productos**
--   **Sistemas de punto de venta**
-
-------------------------------------------------------------------------
+---
 
 # 👨‍💻 Autor
 
@@ -152,7 +128,7 @@ Este sistema puede utilizarse en:
 GitHub\
 https://github.com/nvidiati
 
-------------------------------------------------------------------------
+---
 
 # 📄 Licencia
 
